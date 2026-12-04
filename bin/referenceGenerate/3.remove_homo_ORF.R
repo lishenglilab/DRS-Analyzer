@@ -46,7 +46,7 @@ blast$`% identity` <- as.numeric(blast$`% identity`)
 blast <- left_join(blast,seqdata[,c("query acc.ver","ORF_length")],by = "query acc.ver")
 blast$query_coverage <- (blast$`q. end` - blast$`q. start` + 1)*100/blast$ORF_length
 
-homo <- blast[blast$evalue < 1e-5 & blast$`% identity` >= identity & blast$ORF_length >= identity,]
+homo <- blast[blast$evalue < 1e-5 & blast$`% identity` >= identity & blast$query_coverage >= identity,]
 
 seqdata <- seqdata[!(rownames(seqdata) %in% homo$`query acc.ver`),,drop = F]
 
