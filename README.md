@@ -1,4 +1,4 @@
-<img width="2864" height="1622" alt="image" src="https://github.com/user-attachments/assets/6a676363-c53b-4f32-8708-92a302fd8b67" /># DRS-Analyzer
+# DRS-Analyzer
 
 A Nextflow workflow integrating Oxford Nanopore direct RNA sequencing with transcriptome-guided proteomics.
 
